@@ -1,0 +1,150 @@
+
+{
+  "language": {
+    "name": "Tiếng Việt",
+    "code": "vi"
+  },
+  "commands": {
+    "language": {
+      "title": "Cài đặt ngôn ngữ",
+      "current": "Ngôn ngữ hiện tại",
+      "select": "Chọn ngôn ngữ bạn muốn sử dụng bằng các nút bên dưới:",
+      "changed_desc": "Ngôn ngữ máy chủ đã được đổi thành **{language}**!",
+      "permission_required_button": "Bạn cần có quyền **Quản lý máy chủ** để sử dụng nút này!"
+    },
+    "help": {
+      "title": "Trợ giúp Music Bot",
+      "main_description": "**Bot phát nhạc Discord tiên tiến nhất!** Bạn có thể sử dụng các lệnh và tính năng sau.",
+      "commands_title": "Danh sách lệnh",
+      "stats_servers": "**Máy chủ:** {count}",
+      "stats_active": "**Đang phát nhạc:** {count} máy chủ",
+      "stats_uptime": "**Thời gian hoạt động:** {time}",
+      "button_website": "Trang web",
+      "button_support": "Hỗ trợ"
+    },
+    "search": {
+      "no_results": "Không tìm thấy kết quả nào!",
+      "title": "Kết quả tìm kiếm cho \"{query}\"",
+      "select_description": "Chọn bài hát bạn muốn phát:"
+    },
+    "nowplaying": {
+      "no_track": "Hiện tại không có bài hát nào đang phát!",
+      "title": "Đang phát",
+      "requested_by": "Yêu cầu bởi",
+      "next_song": "Bài hát tiếp theo",
+      "status_paused": "Đã tạm dừng",
+      "volume": "Âm lượng: {volume}%",
+      "footer_more_songs": "Còn {count} bài hát trong hàng chờ",
+      "footer_no_songs": "Không còn bài hát nào trong hàng chờ"
+    },
+    "play": {
+      "description": "Phát nhạc - hỗ trợ YouTube, Spotify, SoundCloud và liên kết trực tiếp",
+      "query_description": "Tên bài hát, nghệ sĩ, liên kết YouTube/Spotify/SoundCloud hoặc liên kết trực tiếp",
+      "voice_channel_required": "Bạn phải tham gia một kênh thoại!",
+      "no_permissions": "Tôi không có quyền phát âm thanh trong kênh thoại này!",
+      "same_channel_required": "Bạn phải ở cùng kênh thoại với bot!",
+      "playlist_success": "Danh sách phát gồm **{count} bài hát** đã được thêm vào hàng chờ!",
+      "track_started": "Bắt đầu phát **{title}**!",
+      "track_queued": "Đã thêm **{title}** vào hàng chờ! (Vị trí: {position})"
+    }
+  },
+  "youtube": {
+    "no_valid_tracks": "Không tìm thấy bài hát hợp lệ nào trong danh sách phát"
+  },
+  "musicplayer": {
+    "no_results_found": "Không tìm thấy kết quả!",
+    "failed_connect_voice": "Không thể kết nối với kênh thoại!",
+    "track_could_not_play": "Không thể phát bài hát này!",
+    "queue_completed": "Đã phát hết hàng chờ",
+    "queue_completed_desc": "Tất cả bài hát đã được phát! Sử dụng lệnh `/play` để thêm bài hát mới."
+  },
+  "modalhandler": {
+    "invalid_volume": "Âm lượng phải là một số từ 0 đến 100!",
+    "volume_changed_desc": "Âm lượng đã được đặt thành **{volume}%**!"
+  },
+  "buttonhandler": {
+    "processing_error": "Đã xảy ra lỗi trong quá trình xử lý!",
+    "music_paused": "Đã tạm dừng nhạc",
+    "music_resumed": "Đã tiếp tục phát nhạc",
+    "song_skipped_title": "Đã bỏ qua bài hát",
+    "no_previous_song": "Không có bài hát trước đó!",
+    "moved_to_previous": "Đã quay lại bài hát trước đó!",
+    "music_stopped_title": "Đã dừng phát nhạc",
+    "songs_cleared": "Đã xóa {count} bài hát khỏi hàng chờ",
+    "no_songs_in_queue": "Không có bài hát nào trong hàng chờ!",
+    "no_songs_to_skip": "Không có bài hát nào để bỏ qua! Hàng chờ hiện đang trống.",
+    "now_playing": "Đang phát",
+    "upcoming_songs": "Các bài hát tiếp theo ({count})",
+    "total_songs": "Tổng cộng {count} bài hát",
+    "songs_shuffled": "Đã xáo trộn {count} bài hát!",
+    "minimum_songs_shuffle": "Hàng chờ phải có ít nhất 2 bài hát để xáo trộn!",
+    "set_volume_title": "Điều chỉnh âm lượng",
+    "volume_label": "Âm lượng (0-100)",
+    "search_expired": "Không tìm thấy kết quả hoặc kết quả tìm kiếm đã hết hạn! Vui lòng tìm kiếm lại.",
+    "invalid_selection": "Lựa chọn không hợp lệ!",
+    "loop_mode_off": "Chế độ lặp đã được **tắt**",
+    "loop_mode_track": "Đã bật chế độ **lặp lại bài hát**. Bài hát hiện tại sẽ được phát liên tục.",
+    "loop_mode_queue": "Đã bật chế độ **lặp lại hàng chờ**. Hàng chờ sẽ tự động phát lại khi kết thúc.",
+    "no_lyrics_found": "Không tìm thấy lời bài hát này.",
+    "lyrics_unavailable": "Lời bài hát này hiện không khả dụng.",
+    "lyrics_title": "Lời bài hát",
+    "lyrics_error": "Không thể tải lời bài hát. Vui lòng thử lại sau."
+  },
+  "musicmanager": {
+    "playback_ended": "Đã kết thúc phát nhạc"
+  },
+  "buttons": {
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "skip": "Bỏ qua",
+    "stop": "Dừng",
+    "queue": "Hàng chờ",
+    "shuffle": "Xáo trộn",
+    "volume": "Âm lượng",
+    "loop_off": "Lặp: Tắt",
+    "loop_track": "Lặp: Bài hát",
+    "loop_queue": "Lặp: Hàng chờ",
+    "autoplay_off": "Tự động phát: Tắt",
+    "autoplay_on": "Tự động phát: Bật",
+    "lyrics": "Lời bài hát"
+  },
+  "errors": {
+    "youtube_bot_detection": "**YouTube đã chặn yêu cầu này (phát hiện bot)**\nYouTube đang từ chối các yêu cầu từ địa chỉ IP của máy chủ chạy bot.\n\n**Cách khắc phục (dành cho chủ bot):** Xuất cookie YouTube vào tệp `cookies.txt` và đặt `COOKIES_FILE=./cookies.txt` trong `.env`, hoặc cấu hình `YOUTUBE_PO_TOKEN` / `PROXY_URL`.\nHướng dẫn chi tiết: README.md, mục \"YouTube: Sign in to confirm you're not a bot\".",
+    "youtube_age_restricted": "**Video bị giới hạn độ tuổi**\nVideo này yêu cầu tài khoản YouTube đã đăng nhập.\n\n**Cách khắc phục (dành cho chủ bot):** Đặt `COOKIES_FILE=./cookies.txt` trong `.env` bằng cookie từ tài khoản YouTube. Xem hướng dẫn trong README.md.",
+    "youtube_unavailable": "**Video không khả dụng**\nVideo này có thể đã bị đặt ở chế độ riêng tư, bị xóa hoặc không khả dụng tại khu vực của bạn. Hãy thử bài hát hoặc liên kết khác.",
+    "youtube_geo_blocked": "**Nội dung bị giới hạn khu vực**\nVideo này bị hạn chế tại khu vực đặt máy chủ chạy bot.\n\n**Cách khắc phục:** Thử liên kết khác hoặc sử dụng VPN/proxy trên máy chủ.",
+    "rate_limited": "**Quá nhiều yêu cầu (bị giới hạn tần suất)**\nYouTube hoặc nền tảng khác đang tạm thời chặn các yêu cầu từ máy chủ này.\n\n**Cách khắc phục:** Chờ vài phút rồi thử lại. Nếu lỗi thường xuyên xảy ra, chủ bot nên cấu hình `COOKIES_FILE` hoặc `PROXY_URL` trong `.env` (xem README.md).",
+    "network_error": "**Lỗi kết nối mạng**\nBot không thể kết nối với nền tảng âm nhạc. Đây thường là sự cố tạm thời.\n\n**Cách khắc phục:** Chờ một lát rồi thử lại. Nếu lỗi vẫn tiếp diễn, hãy kiểm tra kết nối Internet của máy chủ.",
+    "stream_failed": "**Không thể phát luồng âm thanh**\nBot đã tìm thấy bài hát nhưng không thể bắt đầu phát âm thanh.\n\n**Cách khắc phục:** Thử phát lại bài hát. Nếu vẫn không được, hãy thử một phiên bản khác.",
+    "voice_no_permission": "**Thiếu quyền trong kênh thoại**\nBot không có quyền tham gia hoặc phát âm thanh trong kênh thoại của bạn.\n\n**Cách khắc phục:** Vào cài đặt kênh thoại → Quyền → cấp cho bot quyền **Kết nối** và **Nói**.",
+    "unknown": "**Đã xảy ra lỗi không xác định**\nĐã có sự cố trong quá trình xử lý yêu cầu.\n\n**Cách khắc phục:** Thử lại sau ít phút. Nếu lỗi vẫn tiếp diễn, hãy kiểm tra bảng điều khiển bot để xem nhật ký lỗi chi tiết."
+  },
+  "ui": {
+    "voice_full": "Kênh thoại đã đầy.",
+    "live": "Phát trực tiếp",
+    "playlist_truncated": "Chỉ {max} bài hát đầu tiên được thêm vào.",
+    "unsupported": "Liên kết này không được hỗ trợ.",
+    "queue_full": "Hàng chờ đã đầy (tối đa {max} bài hát).",
+    "autoplay_added": "Được thêm bởi tính năng tự động phát",
+    "filter": "Bộ lọc: {filter}",
+    "filter_none": "Không có bộ lọc",
+    "filter_placeholder": "Bộ lọc âm thanh",
+    "left_empty": "Đã rời khỏi kênh thoại vì không còn ai đang nghe.",
+    "no_related": "Tính năng tự động phát không tìm thấy bài hát liên quan.",
+    "previous": "Trước",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "page": "Trang {page}/{pages}",
+    "already_paused": "Nhạc hiện đã được tạm dừng.",
+    "not_paused": "Nhạc hiện không bị tạm dừng.",
+    "jumped": "Đã chuyển đến **{title}**.",
+    "seeked": "Đã tua đến {time}.",
+    "seek_invalid": "Hãy nhập thời gian như 1:30 hoặc 90, nằm trong thời lượng bài hát.",
+    "seek_live": "Bạn không thể tua trong khi phát trực tiếp.",
+    "removed": "Đã xóa **{title}** khỏi hàng chờ.",
+    "moved": "Đã chuyển **{title}** đến vị trí {position}.",
+    "invalid_position": "Không có bài hát nào ở vị trí {position}.",
+    "invite": "Mời bot",
+    "fallback_soundcloud": "YouTube không thể phát bài hát này, vì vậy bot sẽ phát từ SoundCloud."
+  }
+  }
