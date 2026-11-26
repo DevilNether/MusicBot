@@ -47,7 +47,7 @@ function volumeModal(t, volume) {
                 .setStyle(TextInputStyle.Short)
                 .setRequired(true)
                 .setMinLength(1)
-                .setMaxLength(3)
+                .setMaxLength(5)
                 .setValue(String(volume))));
 }
 
